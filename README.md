@@ -13,9 +13,14 @@ Acredito fortemente que estamos vivendo uma das maiores mudanças tecnológicas 
 ### 🧠 [Second Brain: Mensageria SPB e Títulos Públicos](https://github.com/simidut-doc/SPB_Mensageria_TitPublicos)
 Projeto prático construído com Inteligência Artificial (Google NotebookLM e Claude) para atuar como um "Segundo Cérebro". O objetivo é apoiar equipes de TI na sustentação e evolução de sistemas do Sistema de Pagamentos Brasileiro (SPB), transformando densos manuais do Banco Central em uma base de conhecimento interativa e livre de alucinações.
 ---
+### 📊 [Dashboard em Minutos](https://github.com/simidut-doc/Dashboard_em_Minutos)
+
+Projeto prático de um gerador de dashboards construído com Inteligência Artificial (Claude), que transforma uma simples planilha de dados em visualizações prontas para decisão. A partir de uma base anexada, a ferramenta analisa tendências, define indicadores e entrega o resultado em dois formatos — HTML interativo e PDF — sem depender de conhecimento prévio em ciência de dados.
+---
 ## 🛠️ Tecnologias & Interesses
 - **Cloud & Arquitetura:** AWS, Migrações, Transformação Digital
 - **Inteligência Artificial:** IA Generativa, Engenharia de Prompts (NotebookLM, Claude, Gemini, ChatGPT)
+- **Dados & Automação:** Análise Exploratória de Dados, Geração de Dashboards, Data Storytelling
 - **Negócios:** Mercado Financeiro, Eficiência Operacional, Inovação Estratégica
 ---
 ## 📫 Como me encontrar
