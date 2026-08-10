@@ -9,7 +9,7 @@ Com **mais de 25 anos de experiência** com tecnologia voltada para o mercado fi
 - **Inteligência Artificial (IA Generativa, Engenharia de Prompts, Agentes)**
 Acredito fortemente que estamos vivendo uma das maiores mudanças tecnológicas da história. Meu objetivo atual é não apenas entender a IA, mas dominá-la e aplicá-la estrategicamente na **resolução de problemas reais**, aumentando a produtividade e impulsionando a transformação dos negócios.
 ---
-## 🚀 Projetos em Destaque
+## 🚀 Projetos de IA em Destaque
 ### 🧠 [Second Brain: Mensageria SPB e Títulos Públicos](https://github.com/simidut-doc/SPB_Mensageria_TitPublicos)
 Projeto prático construído com Inteligência Artificial (Google NotebookLM e Claude) para atuar como um "Segundo Cérebro". O objetivo é apoiar equipes de TI na sustentação e evolução de sistemas do Sistema de Pagamentos Brasileiro (SPB), transformando densos manuais do Banco Central em uma base de conhecimento interativa e livre de alucinações.
 ---
